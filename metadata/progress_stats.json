@@ -1,0 +1,22 @@
+{
+  "timestamp": "2025-11-22T03:17:37.292884",
+  "raw_files": {
+    "phin": 10,
+    "khaen": 10,
+    "ensemble": 5
+  },
+  "processed_files": {
+    "phin": 10,
+    "khaen": 0,
+    "ensemble": 0
+  },
+  "features_extracted": {
+    "phin": 60,
+    "khaen": 0,
+    "ensemble": 0
+  },
+  "total_files": 0,
+  "total_raw": 25,
+  "total_processed": 10,
+  "total_features": 60
+}

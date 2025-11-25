@@ -1,0 +1,8 @@
+"""
+Test package for Isan Traditional Music MIR Dataset
+"""
+import sys
+import os
+
+# Add the project root to the Python path for testing
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
